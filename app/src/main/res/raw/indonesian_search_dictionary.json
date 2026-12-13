@@ -1,0 +1,148 @@
+{
+  "version": 2,
+  "description": "Extensible Indonesian search dictionary mapping everyday words, synonyms, common typos, time phrases, media types, and English AI labels to Indonesian search tags.",
+  "typos": {
+    "poto": "foto",
+    "fpto": "foto",
+    "phto": "foto",
+    "kemaren": "kemarin",
+    "kmrn": "kemarin",
+    "skrg": "sekarang",
+    "bln": "bulan",
+    "thn": "tahun",
+    "kucng": "kucing",
+    "pantau": "pantai",
+    "malamm": "malam",
+    "malem": "malam",
+    "strk": "struk",
+    "kwitansi": "struk",
+    "kuitansi": "struk",
+    "rekaman": "video",
+    "vidio": "video",
+    "vdo": "video",
+    "gunug": "gunung",
+    "maknan": "makanan",
+    "sepedah": "sepeda"
+  },
+  "concepts": [
+    {
+      "id": "cat",
+      "labelId": "Kucing",
+      "englishLabels": ["cat", "kitten", "feline", "whiskers"],
+      "keywords": ["kucing", "meong", "pus", "anak kucing", "kucingku"]
+    },
+    {
+      "id": "dog",
+      "labelId": "Anjing",
+      "englishLabels": ["dog", "puppy", "canine"],
+      "keywords": ["anjing", "gukguk", "anak anjing"]
+    },
+    {
+      "id": "beach",
+      "labelId": "Pantai & Laut",
+      "englishLabels": ["beach", "ocean", "sea", "coast", "shore", "sand", "wave", "water"],
+      "keywords": ["pantai", "laut", "ombak", "pasir", "pesisir", "pulau", "air"]
+    },
+    {
+      "id": "night",
+      "labelId": "Malam Hari",
+      "englishLabels": ["night", "dark", "moon", "stars", "nightscape", "midnight"],
+      "keywords": ["malam", "malem", "gelap", "bulan", "bintang", "lampu malam"]
+    },
+    {
+      "id": "rice_field",
+      "labelId": "Sawah & Alam",
+      "englishLabels": ["field", "rice field", "paddy", "farm", "meadow", "grass", "nature", "landscape", "tree", "forest"],
+      "keywords": ["sawah", "padi", "ladang", "kebun", "hijau", "pedesaan", "alam", "pohon", "hutan", "rumput"]
+    },
+    {
+      "id": "mountain",
+      "labelId": "Gunung & Bukit",
+      "englishLabels": ["mountain", "hill", "peak", "volcano", "valley", "rock", "cliff"],
+      "keywords": ["gunung", "bukit", "puncak", "pendakian", "lembah", "tebing"]
+    },
+    {
+      "id": "receipt",
+      "labelId": "Struk & Nota",
+      "englishLabels": ["receipt", "invoice", "bill", "text", "paper", "ticket"],
+      "keywords": ["struk", "struk belanja", "nota", "bon", "kuitansi", "tagihan", "belanja", "total", "rp", "harga"]
+    },
+    {
+      "id": "motorcycle",
+      "labelId": "Sepeda Motor",
+      "englishLabels": ["motorcycle", "motorbike", "scooter", "moped"],
+      "keywords": ["motor", "sepeda motor", "skuter", "matic", "vespa"]
+    },
+    {
+      "id": "bicycle",
+      "labelId": "Sepeda",
+      "englishLabels": ["bicycle", "bike", "cycling"],
+      "keywords": ["sepeda", "gowes", "sepedaan"]
+    },
+    {
+      "id": "car",
+      "labelId": "Mobil",
+      "englishLabels": ["car", "vehicle", "sedan", "suv", "automobile", "wheel", "tire", "bus", "truck"],
+      "keywords": ["mobil", "kendaraan", "otomotif", "bus", "truk"]
+    },
+    {
+      "id": "food",
+      "labelId": "Makanan & Minuman",
+      "englishLabels": ["food", "meal", "dish", "drink", "coffee", "tea", "cake", "fruit", "vegetable", "bread", "rice", "cuisine", "tableware"],
+      "keywords": ["makanan", "makan", "minuman", "kopi", "teh", "nasi", "kue", "buah", "kuliner", "jajanan", "sarapan"]
+    },
+    {
+      "id": "flower",
+      "labelId": "Bunga & Tanaman",
+      "englishLabels": ["flower", "blossom", "petal", "plant", "leaf", "garden", "flora"],
+      "keywords": ["bunga", "kembang", "tanaman", "taman", "daun"]
+    },
+    {
+      "id": "sunset",
+      "labelId": "Senja & Langit",
+      "englishLabels": ["sunset", "sunrise", "dusk", "dawn", "sky", "cloud", "horizon"],
+      "keywords": ["senja", "sore", "matahari terbenam", "matahari terbit", "fajar", "langit", "awan"]
+    },
+    {
+      "id": "document",
+      "labelId": "Dokumen & Catatan",
+      "englishLabels": ["document", "paper", "book", "page", "letter", "handwriting", "screenshot", "font"],
+      "keywords": ["dokumen", "ktp", "surat", "catatan", "buku", "kertas", "formulir", "teks", "tulisan"]
+    },
+    {
+      "id": "building",
+      "labelId": "Bangunan & Kota",
+      "englishLabels": ["building", "architecture", "house", "city", "street", "bridge", "tower", "office", "room"],
+      "keywords": ["bangunan", "gedung", "rumah", "kota", "jalan", "jembatan", "kantor", "kamar"]
+    },
+    {
+      "id": "person",
+      "labelId": "Orang & Wajah",
+      "englishLabels": ["person", "people", "face", "portrait", "selfie", "smile", "human", "crowd"],
+      "keywords": ["orang", "wajah", "muka", "keluarga", "teman", "foto diri", "selfie", "senyum"]
+    },
+    {
+      "id": "animal",
+      "labelId": "Hewan",
+      "englishLabels": ["animal", "bird", "fish", "butterfly", "wildlife", "pet"],
+      "keywords": ["hewan", "binatang", "burung", "ikan", "kupu-kupu", "peliharaan"]
+    }
+  ],
+  "mediaTypes": {
+    "foto": "IMAGE",
+    "gambar": "IMAGE",
+    "jepretan": "IMAGE",
+    "video": "VIDEO",
+    "klip": "VIDEO",
+    "screenshot": "SCREENSHOT",
+    "tangkapan layar": "SCREENSHOT",
+    "ss": "SCREENSHOT"
+  },
+  "timePhrases": {
+    "hari ini": "TODAY",
+    "kemarin": "YESTERDAY",
+    "minggu lalu": "LAST_WEEK",
+    "bulan lalu": "LAST_MONTH",
+    "tahun lalu": "LAST_YEAR"
+  }
+}

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Subtle shadow underneath the photo frame inside the 66dp safe zone -->
+    <path
+        android:fillColor="#290F172A"
+        android:fillType="evenOdd"
+        android:pathData="M38,34 L70,34 A8,8 0 0 1 78,42 L78,70 A8,8 0 0 1 70,78 L38,78 A8,8 0 0 1 30,70 L30,42 A8,8 0 0 1 38,34 Z M39,39 L69,39 A4,4 0 0 1 73,43 L73,69 A4,4 0 0 1 69,73 L39,73 A4,4 0 0 1 35,69 L35,43 A4,4 0 0 1 39,39 Z" />
+
+    <!-- Crisp white photo frame inside 66dp safe zone (30..78, 32..76) -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:fillType="evenOdd"
+        android:pathData="M38,32 L70,32 A8,8 0 0 1 78,40 L78,68 A8,8 0 0 1 70,76 L38,76 A8,8 0 0 1 30,68 L30,40 A8,8 0 0 1 38,32 Z M39,37 L69,37 A4,4 0 0 1 73,41 L73,67 A4,4 0 0 1 69,71 L39,71 A4,4 0 0 1 35,67 L35,41 A4,4 0 0 1 39,37 Z" />
+
+    <!-- Stylized mountain silhouette inside frame -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M35,71 L35,63.5 L46.5,51.5 A2,2 0 0 1 49.5,51.5 L56.5,59 L61.5,54 A2,2 0 0 1 64.5,54 L73,62.5 L73,71 Z" />
+
+    <!-- Sun circle inside frame -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M62,41.2 A3.8,3.8 0 1,0 62,48.8 A3.8,3.8 0 1,0 62,41.2 Z" />
+</vector>

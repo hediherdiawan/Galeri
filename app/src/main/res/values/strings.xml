@@ -1,0 +1,187 @@
+<resources>
+    <string name="app_name">Lumina</string>
+
+    <!-- Bottom & Rail Navigation (4 tabs only) -->
+    <string name="nav_photos">Photos</string>
+    <string name="nav_albums">Albums</string>
+    <string name="nav_search">Search</string>
+    <string name="nav_vault">Vault</string>
+
+    <!-- Common Actions -->
+    <string name="action_settings">Settings</string>
+    <string name="action_back">Back</string>
+    <string name="action_close">Close</string>
+    <string name="action_skip">Skip</string>
+    <string name="action_next">Next</string>
+    <string name="action_get_started">Get Started</string>
+    <string name="action_continue">Continue</string>
+    <string name="action_allow_access">Allow Access</string>
+    <string name="action_pick_photos">Pick Photos Instead</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_save">Save</string>
+    <string name="action_create">Create</string>
+    <string name="action_share">Share</string>
+    <string name="action_favorite">Favorite</string>
+    <string name="action_unfavorite">Unfavorite</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_restore">Restore</string>
+    <string name="action_copy">Copy</string>
+    <string name="action_move">Move</string>
+    <string name="action_info">Info</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_select_all">Select All</string>
+    <string name="action_clear_selection">Clear</string>
+    <string name="action_move_to_vault">Move to Vault</string>
+    <string name="action_add_to_album">Add to Album</string>
+
+    <!-- Onboarding / Welcome Guide -->
+    <string name="onboarding_badge">Private On-Device Gallery</string>
+    <string name="onboarding_title_1">Your photos, simple and calm</string>
+    <string name="onboarding_desc_1">Browse memories by date with plenty of breathing room, smooth scrolling, and pinch-to-resize grids.</string>
+    <string name="onboarding_title_2">Search naturally in Indonesian</string>
+    <string name="onboarding_desc_2">Find moments by typing everyday Indonesian words like kucing, sawah, pantai malam, or text inside photos — 100% offline.</string>
+    <string name="onboarding_title_3">Protected private Vault</string>
+    <string name="onboarding_desc_3">Lock sensitive photos and videos with AES-256 encryption, PIN, or your phone fingerprint. Nothing ever leaves your device.</string>
+    <string name="onboarding_reopen">Open Welcome Guide</string>
+
+    <!-- Photos Screen -->
+    <string name="photos_title">Photos</string>
+    <string name="photos_subtitle_count">%1$d items · On-device</string>
+    <string name="photos_empty_title">No photos yet</string>
+    <string name="photos_empty_desc">Photos and videos on your device will appear here grouped by date. Pinch with two fingers anytime to resize the grid.</string>
+    <string name="photos_permission_title">Allow access to photos and videos</string>
+    <string name="photos_permission_desc">Lumina only uses access to organize and display your local library. Your photos never leave your phone.</string>
+    <string name="photos_selected_count">%1$d selected</string>
+    <string name="photos_grid_columns_fmt">%1$d columns</string>
+
+    <!-- Albums Screen -->
+    <string name="albums_title">Albums</string>
+    <string name="albums_subtitle">Automatic &amp; custom collections</string>
+    <string name="albums_auto_section">Smart Device Folders</string>
+    <string name="albums_custom_section">Your Collections</string>
+    <string name="albums_new_album">New Album</string>
+    <string name="albums_new_album_hint">Album name</string>
+    <string name="album_camera">Camera</string>
+    <string name="album_screenshots">Screenshots</string>
+    <string name="album_whatsapp">WhatsApp</string>
+    <string name="album_videos">Videos</string>
+    <string name="album_downloads">Downloads</string>
+    <string name="album_favorites">Favorites</string>
+    <string name="album_trash">Trash (30 days)</string>
+    <string name="album_item_count">%1$d items</string>
+    <string name="trash_notice">Items in Trash are permanently removed after 30 days.</string>
+    <string name="trash_restore">Restore</string>
+    <string name="trash_delete_forever">Delete Forever</string>
+    <string name="copy_to_folder_title">Copy to Folder</string>
+    <string name="copy_to_folder_hint">Folder name (e.g. Travel)</string>
+
+    <!-- Media Info Sheet -->
+    <string name="info_title">Details</string>
+    <string name="info_date">Date</string>
+    <string name="info_dimensions">Dimensions</string>
+    <string name="info_size">File Size</string>
+    <string name="info_path">Folder Path</string>
+    <string name="info_camera">Camera</string>
+    <string name="info_location">Location</string>
+
+    <!-- Video Player -->
+    <string name="player_play">Play</string>
+    <string name="player_pause">Pause</string>
+    <string name="player_rewind_10">Rewind 10s</string>
+    <string name="player_forward_10">Forward 10s</string>
+    <string name="player_speed">Speed</string>
+    <string name="player_rotate">Rotate</string>
+    <string name="player_pip">Picture-in-Picture</string>
+    <string name="player_pip_disabled_vault">Picture-in-Picture is disabled for Vault videos.</string>
+    <string name="player_brightness">Brightness</string>
+    <string name="player_volume">Volume</string>
+
+    <!-- Editor & AI Enhance -->
+    <string name="editor_title">Edit Photo</string>
+    <string name="editor_save_copy">Save Copy</string>
+    <string name="editor_saved_toast">Saved as a new copy in Pictures/Lumina</string>
+    <string name="editor_save_failed">Could not save photo copy.</string>
+    <string name="editor_undo">Undo</string>
+    <string name="editor_redo">Redo</string>
+    <string name="editor_compare_hold">Hold to Compare</string>
+    <string name="editor_comparing">Original</string>
+    <string name="editor_tab_ai">AI Enhance</string>
+    <string name="editor_tab_crop">Crop &amp; Rotate</string>
+    <string name="editor_tab_adjust">Adjust</string>
+    <string name="editor_tab_filter">Filters</string>
+    <string name="editor_auto_enhance">Auto Enhance</string>
+    <string name="editor_night_photo">Night Photo</string>
+    <string name="editor_reduce_noise">Reduce Noise</string>
+    <string name="editor_sharpen">Sharpen</string>
+    <string name="editor_brighten_face">Brighten Face</string>
+    <string name="editor_strength">Strength</string>
+    <string name="editor_rotate_90">Rotate 90°</string>
+    <string name="editor_straighten">Straighten</string>
+    <string name="editor_brightness">Brightness</string>
+    <string name="editor_contrast">Contrast</string>
+    <string name="editor_saturation">Saturation</string>
+    <string name="editor_sharpness">Sharpness</string>
+    <string name="editor_reset">Reset</string>
+    <string name="editor_original_safe">Original photo is never overwritten.</string>
+
+    <!-- Search Screen -->
+    <string name="search_title">Search</string>
+    <string name="search_subtitle">On-device Indonesian smart search</string>
+    <string name="search_hint">Search... (contoh: kucing)</string>
+    <string name="search_clear">Clear search</string>
+    <string name="search_suggestions_title">Try Indonesian keywords</string>
+    <string name="search_history_title">Recent searches</string>
+    <string name="search_clear_history">Clear History</string>
+    <string name="search_indexing_status">Indexed %1$d of %2$d items on device</string>
+    <string name="search_index_now">Index Now</string>
+    <string name="search_face_opt_in_title">Optional People Grouping</string>
+    <string name="search_face_opt_in_desc">Group similar faces locally on your phone. Disabled by default; face data never leaves your device.</string>
+    <string name="search_face_enable">Enable</string>
+    <string name="search_face_disable">Disable</string>
+    <string name="search_face_groups_title">People Clusters (On-Device)</string>
+    <string name="search_no_results">No matching photos or videos found.</string>
+    <string name="search_privacy_note">All image labeling, OCR, and face clustering run strictly on your device.</string>
+
+    <!-- Vault Screen -->
+    <string name="vault_title">Vault</string>
+    <string name="vault_subtitle">AES-256 encrypted private space</string>
+    <string name="vault_setup_title">Create your Vault PIN or Password</string>
+    <string name="vault_setup_desc">Your PIN or password is processed with Argon2id and protects your private files. Keep your recovery code safe.</string>
+    <string name="vault_pin_label">PIN or Password (min. 4 characters)</string>
+    <string name="vault_pin_confirm_label">Confirm PIN or Password</string>
+    <string name="vault_pin_mismatch">PIN or password does not match.</string>
+    <string name="vault_pin_too_short">Use at least 4 characters.</string>
+    <string name="vault_enable_biometric">Allow fingerprint unlock (BiometricPrompt)</string>
+    <string name="vault_create_button">Create Vault</string>
+    <string name="vault_unlock_title">Vault is Locked</string>
+    <string name="vault_unlock_button">Unlock</string>
+    <string name="vault_biometric_button">Use Fingerprint</string>
+    <string name="vault_recovery_button">Use Recovery Code</string>
+    <string name="vault_recovery_code_label">Recovery Code</string>
+    <string name="vault_recovery_saved_title">Save Your Recovery Code</string>
+    <string name="vault_recovery_saved_desc">Your password and recovery code still unlock Vault even if your phone fingerprints change.</string>
+    <string name="vault_lock_now">Lock Vault</string>
+    <string name="vault_add_media">Hide Photos or Videos</string>
+    <string name="vault_export_backup">Export Encrypted Backup</string>
+    <string name="vault_import_backup">Restore Encrypted Backup</string>
+    <string name="vault_empty">Vault is empty. Use Hide Photos or Videos to move private items here.</string>
+    <string name="vault_warning_uninstall">Important: Uninstalling this app permanently deletes all files inside Vault. Always export an encrypted backup first.</string>
+    <string name="vault_screenshot_blocked">Screenshots and screen recording are blocked while Vault is open.</string>
+    <string name="vault_restore_to_gallery">Restore to Gallery</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_appearance_section">Appearance</string>
+    <string name="settings_theme_label">Theme</string>
+    <string name="theme_system">Follow System</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="theme_amoled">AMOLED Pure Black</string>
+    <string name="settings_dynamic_color">Dynamic Color (Android 12+)</string>
+    <string name="settings_dynamic_color_desc">Match accent colors to your wallpaper when not using AMOLED black.</string>
+    <string name="settings_privacy_section">Privacy &amp; Help</string>
+    <string name="settings_offline_badge">100% On-Device · Zero Cloud Uploads</string>
+    <string name="settings_licenses_title">Open-Source &amp; On-Device AI Licenses</string>
+    <string name="settings_licenses_desc">Jetpack Compose, Room, Paging 3, Media3, Coil, WorkManager, Biometric, ExifInterface (Apache 2.0) · Google ML Kit On-Device (Google APIs Terms / Apache 2.0) · RFC 9106 Argon2id &amp; AES-256-GCM (Standard Open Specification)</string>
+    <string name="settings_version_label">Version 1.0 · Final Release</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "Lumina",
+  "description": "Lightweight, private, modern Android photo and video gallery with on-device search, editor, AI photo enhancement, and encrypted Vault.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
